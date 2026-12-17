@@ -22,7 +22,6 @@ def main() -> None:
     path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(RECIPE)
-    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
